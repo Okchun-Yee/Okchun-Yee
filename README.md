@@ -25,4 +25,4 @@
 
 | Language | Engine | Tool |
 |---|---|---|
-| <img src="https://skillicons.dev/icons?i=cs,cpp" alt="C#, C++" height="40" /> | <img src="https://skillicons.dev/icons?i=unity,unreal" alt="Unity, Unreal Engine" height="40" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VSCode" height="40" /> |
+| <img src="https://skillicons.dev/icons?i=cs,cpp" alt="C#, C++" height="40" /> | <img src="https://skillicons.dev/icons?i=unity,unreal" alt="Unity, Unreal Engine" height="40" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub" height="40" /> |
